@@ -1,0 +1,3 @@
+com\example\fingerprintmatcher\FingerprintMatcherApplication.class
+com\example\fingerprintmatcher\controller\FingerprintController.class
+com\example\fingerprintmatcher\controller\FingerprintController$MatchResponse.class

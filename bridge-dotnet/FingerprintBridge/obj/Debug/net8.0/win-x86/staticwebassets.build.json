@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "b8GfqRxDubq7r+I98kLI1IjCsdrXn3U+ZfOeOYXrumg=",
+  "Source": "FingerprintBridge",
+  "BasePath": "_content/FingerprintBridge",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
